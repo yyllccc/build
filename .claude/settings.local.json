@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//f/work/test/month6year2026/build/**)",
+      "Bash(done)",
+      "Bash(python -c \"import sphinx; print\\(sphinx.__version__\\)\")",
+      "Bash(python -c \"import docutils; print\\(docutils.__version__\\)\")"
+    ]
+  }
+}

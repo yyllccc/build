@@ -393,7 +393,7 @@ build aims for reproducible builds by:
 
 However, full reproducibility also requires pinned backend versions in ``requires``, reproducible builds in your backend
 (some backends support ``SOURCE_DATE_EPOCH``), consistent Python version, and consistent platform for platform-specific
-wheels.
+wheels. See :doc:`../how-to/reproducible-builds` for a detailed configuration guide.
 
 ***************
  Build Reports
