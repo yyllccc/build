@@ -254,6 +254,24 @@ guaranteed cache miss - use ``--sdist-extract-dir`` to pin the path instead.
 
 See :doc:`../how-to/troubleshooting` for debugging examples.
 
+*********************
+ Reproducible Builds
+*********************
+
+``SOURCE_DATE_EPOCH``
+=====================
+
+A Unix timestamp used to make builds `reproducible <https://reproducible-builds.org/docs/source-date-epoch/>`_. build does
+not read this variable; it forwards it unchanged to the build backend, and backends that support it stamp files inside the
+archive with this time instead of the current time. Set it from version control so the value is deterministic.
+
+.. code-block:: console
+
+    $ export SOURCE_DATE_EPOCH=$(git log -1 --pretty=%ct)
+    $ python -m build
+
+See :doc:`../how-to/reproducible-builds` for a complete guide.
+
 ****************************
  Backend-Specific Variables
 ****************************
@@ -311,6 +329,7 @@ For more details and examples, see :doc:`../how-to/corporate-environments` and t
 **********
 
 - :doc:`../how-to/corporate-environments` for proxy and SSL configuration
+- :doc:`../how-to/reproducible-builds` for ``SOURCE_DATE_EPOCH`` and reproducible builds
 - :doc:`../how-to/troubleshooting` for common issues
 - :doc:`cli` for command-line options
 - `pip documentation <https://pip.pypa.io/en/stable/topics/configuration/>`_ for pip configuration

@@ -72,6 +72,7 @@ Where to start
    how-to/ci-cd
    how-to/corporate-environments
    how-to/config-settings
+   how-to/reproducible-builds
    how-to/troubleshooting
 
 .. toctree::

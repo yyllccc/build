@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m sphinx -b dummy docs docs/_build_check)",
+      "Bash(echo \"EXIT: $PIPESTATUS[0]\")"
+    ]
+  }
+}

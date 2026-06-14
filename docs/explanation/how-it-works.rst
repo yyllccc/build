@@ -395,6 +395,9 @@ However, full reproducibility also requires pinned backend versions in ``require
 (some backends support ``SOURCE_DATE_EPOCH``), consistent Python version, and consistent platform for platform-specific
 wheels.
 
+For a practical, step-by-step guide — pinning dependencies, setting ``SOURCE_DATE_EPOCH``, verifying artifact hashes with
+``--report``, and inspecting ``METADATA``/``RECORD`` — see :doc:`../how-to/reproducible-builds`.
+
 ***************
  Build Reports
 ***************
